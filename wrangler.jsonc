@@ -1,0 +1,15 @@
+{
+  // Cloudflare Workers configuration for the YouTube Live PoC.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "youtube-live-poc",
+  "main": "src/index.js",
+  "compatibility_date": "2024-11-01",
+
+  // Not strictly required for this PoC, but harmless to enable in case
+  // you later want Node-style APIs (Buffer, etc.) for manifest parsing.
+  "compatibility_flags": ["nodejs_compat"],
+
+  "observability": {
+    "enabled": true
+  }
+}

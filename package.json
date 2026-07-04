@@ -1,0 +1,15 @@
+{
+  "name": "youtube-live-poc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Research PoC: determine whether Cloudflare Workers can retrieve and inspect a public YouTube Live stream's manifest/segment data.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
